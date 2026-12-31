@@ -38,6 +38,7 @@ export interface ListUsersInput{
 }
 
 export interface LoginOutput{
+    refreshToken: string;
     accessToken: string;
     user: UserOutput
 }
