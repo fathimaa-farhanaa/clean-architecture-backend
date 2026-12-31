@@ -31,7 +31,7 @@ export interface ChangePasswordInput{
     newPassword: string
 }
 
-export interface ListUsersInput{
+export interface GetUsersInput{
     page: number;
     limit: number;
     search?: string
