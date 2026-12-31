@@ -1,6 +1,6 @@
 import { IRefreshTokenRepository } from "../../../domain/repositories/IRefreshTokenRepository";
 import { IUserRepository } from "../../../domain/repositories/IUserRepository";
-import { LoginInput, LoginOutput} from "../../dtos/UserDTO";
+import { LoginInput, LoginOutput } from "../../dtos/AuthDTO";
 import { UserMapper } from "../../mappers/UserMapper";
 import { IJwtService } from "../../services/interfaces/IJwtService";
 import { IPasswordService } from "../../services/interfaces/IPasswordService";

@@ -9,5 +9,5 @@ export interface IUserRepository{
         page?:number; search?:string; limit?:number;
     }): Promise<User[]>;
     update(user:User):Promise<User>;
-    delete(user:User):string;
+    save(user: User): Promise<User>;
 }

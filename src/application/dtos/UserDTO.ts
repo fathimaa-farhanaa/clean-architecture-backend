@@ -1,16 +1,4 @@
 import { userRole } from "../../domain/entities/userEnum";
-
-export interface RegisterInput{
-    name: string;
-    email: string;
-    password: string;
-}
-
-export interface LoginInput{
-    email: string;
-    password: string;
-}
-
 export interface UserOutput{
     id: string;
     name:string;
@@ -18,32 +6,8 @@ export interface UserOutput{
     role:userRole
     createdAt: Date 
 }
-
-export interface UpdateUserInput{
-    id: string;
-    name?: string;
-    email?: string;
-}
-
 export interface ChangePasswordInput{
     id: string;
     currentPassword: string;
     newPassword: string
-}
-
-export interface GetUsersInput{
-    page: number;
-    limit: number;
-    search?: string
-}
-
-export interface LoginOutput{
-    refreshToken: string;
-    accessToken: string;
-    user: UserOutput
-}
-
-export interface RefreshTokenOutput{
-    accessToken: string,
-    refreshToken: string
 }

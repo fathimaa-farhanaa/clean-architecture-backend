@@ -1,6 +1,6 @@
 import { IRefreshTokenRepository } from "../../../domain/repositories/IRefreshTokenRepository";
 import { IUserRepository } from "../../../domain/repositories/IUserRepository";
-import { RefreshTokenOutput } from "../../dtos/UserDTO";
+import { RefreshTokenOutput } from "../../dtos/AuthDTO";
 import { IJwtService } from "../../services/interfaces/IJwtService";
 import { ITokenHashService } from "../../services/interfaces/ITokenHashService";
 
