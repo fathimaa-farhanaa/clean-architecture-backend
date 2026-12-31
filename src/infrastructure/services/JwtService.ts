@@ -1,4 +1,4 @@
-import { IJwtService } from "./interfaces/IJwtService";
+import { IJwtService } from "../../application/services/interfaces/IJwtService";
 import jwt from "jsonwebtoken";
 
 export class JwtService implements IJwtService{

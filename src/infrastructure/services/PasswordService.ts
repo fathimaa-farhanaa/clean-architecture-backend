@@ -1,5 +1,5 @@
 import bcrypt from "bcrypt"
-import { IPasswordService } from "./interfaces/IPasswordService";
+import { IPasswordService } from "../../application/services/interfaces/IPasswordService";
 
 export class PasswordHasher implements IPasswordService{
     private readonly saltRound: number = 10;
