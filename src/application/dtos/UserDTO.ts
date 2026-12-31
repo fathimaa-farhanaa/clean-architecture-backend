@@ -43,11 +43,7 @@ export interface LoginOutput{
     user: UserOutput
 }
 
-export interface ForgotPasswordInput{
-    email:string
-}
-
-export interface ResetPasswordInput{
-    newPassword: string;
-    confirmPassword: string
+export interface RefreshTokenOutput{
+    accessToken: string,
+    refreshToken: string
 }
