@@ -1,5 +1,5 @@
 import { createHash, timingSafeEqual } from "node:crypto";
-import { ITokenHashService } from "./interfaces/ITokenHashService";
+import { ITokenHashService } from "../../application/services/interfaces/ITokenHashService";
 
 export class TokenHasher implements ITokenHashService {
 
